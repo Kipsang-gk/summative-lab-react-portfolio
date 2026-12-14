@@ -1,7 +1,7 @@
 function Header() {
   return (
     <header>
-      <h1>Personal Project Showcase App</h1>
+      <h2>Personal Project Showcase App</h2>
     </header>
   );
 }

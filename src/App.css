@@ -1,0 +1,188 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #efefef;
+  color: #111;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+button,
+input,
+textarea {
+  font: inherit;
+}
+
+.App {
+  width: calc(100% - 28px);
+  max-width: 520px;
+  min-height: 100vh;
+  margin: 0 auto;
+  background: #fff;
+  box-shadow: 0 0 2px rgb(0 0 0 / 8%);
+}
+
+header {
+  display: flex;
+  align-items: center;
+  height: 56px;
+  padding: 0 78px;
+  border-bottom: 1px solid #bcbcbc;
+  background: turquoise;
+  border-radius: 5px;
+}
+
+header h2 {
+  margin: 0;
+  font-size: 20px;
+  font-weight: 700;
+}
+
+main {
+  padding: 20px 20px 28px;
+}
+
+.projects-form-panel,
+.projects-panel {
+  border: 1px solid #bcbcbc;
+  border-radius: 7px;
+  background: #fff;
+}
+
+.projects-form-panel {
+  padding: 13px 13px 14px;
+}
+
+.projects-form-panel h2 {
+  margin: 0 0 12px;
+  font-size: 18px;
+}
+
+.projects-form {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.projects-form label {
+  margin-bottom: 5px;
+  font-size: 14px;
+}
+
+.projects-form input,
+.projects-form textarea,
+.search-bar input {
+  width: 100%;
+  border: 1px solid #8c8c8c;
+  border-radius: 5px;
+  background: #fff;
+}
+
+.projects-form input {
+  height: 34px;
+  margin-bottom: 12px;
+  padding: 6px 9px;
+}
+
+.projects-form textarea {
+  height: 76px;
+  margin-bottom: 13px;
+  padding: 8px 9px;
+  resize: vertical;
+}
+
+.projects-form button {
+  min-width: 78px;
+  height: 32px;
+  border: 1px solid #999;
+  border-radius: 5px;
+  background: #f0f0f0;
+  cursor: pointer;
+}
+
+.projects-form button:hover,
+.delete-project:hover {
+  background: #e4e4e4;
+}
+
+.projects-panel {
+  margin-top: 20px;
+  padding: 13px;
+}
+
+.search-bar {
+  margin-bottom: 13px;
+}
+
+.search-bar input {
+  height: 33px;
+  padding: 6px 9px;
+}
+
+.project-list {
+  border: 1px solid #bcbcbc;
+  border-radius: 5px;
+  overflow: hidden;
+}
+
+.project-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  min-height: 73px;
+  padding: 10px 12px 10px 10px;
+  border-bottom: 1px solid #bcbcbc;
+  background-color: chocolate;
+}
+
+.project-card:last-child {
+  border-bottom: 0;
+}
+
+.delete-project {
+  flex: 0 0 auto;
+  width: 46px;
+  height: 46px;
+  padding: 0 0 5px;
+  border: 1px solid #999;
+  border-radius: 5px;
+  background: #f0f0f0;
+  font-size: 40px;
+  font-weight: 200;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.project-card h3 {
+  margin: 1px 0 4px;
+  font-size: 17px;
+  font-weight: 700;
+}
+
+.project-card p {
+  margin: 0;
+  font-size: 13px;
+}
+
+.empty-projects {
+  margin: 0;
+  padding: 18px;
+  text-align: center;
+  color: #666;
+}
+
+@media (max-width: 560px) {
+  .App {
+    width: 100%;
+  }
+
+  header {
+    padding: 0 20px;
+  }
+
+  main {
+    padding: 16px 14px 24px;
+  }
+}

@@ -1,9 +1,19 @@
-function ProjectCard() {
+function ProjectCard({ project, onDeleteProject }) {
   return (
-    <div className="project-card">
-      <h2>Project Title</h2>
-      <p>Project description goes here.</p>
-    </div>
+    <article className="project-card">
+      <button
+        className="delete-project"
+        type="button"
+        aria-label={`Delete ${project.title}`}
+        onClick={() => onDeleteProject(project.id)}
+      >
+        &times;
+      </button>
+      <div>
+        <h3>{project.title}</h3>
+        <p>{project.description}</p>
+      </div>
+    </article>
   );
 }
 
